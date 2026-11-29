@@ -11,4 +11,3 @@
 
 Адрес будущего сайта: `https://llinaxx.github.io/devops-docs/`.
 
-[Несуществующая страница](missing.md)
