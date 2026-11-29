@@ -10,3 +10,5 @@
 4. GitHub Pages публикует артефакт сборки.
 
 Адрес будущего сайта: `https://llinaxx.github.io/devops-docs/`.
+
+[Несуществующая страница](missing.md)
